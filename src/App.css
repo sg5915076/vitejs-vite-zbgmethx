@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* ----------------- NAVBAR ----------------- */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.search {
+  width: 40%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Upload button (if used as plain HTML button) */
+.upload-btn {
+  background: black;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ----------------- HEADER ----------------- */
+
+.welcome {
+  font-size: 32px;
+  margin: 24px 40px;
+  color: #333;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* ----------------- GRID ----------------- */
+
+.grid {
+  padding: 20px 40px 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* ----------------- CARD ----------------- */
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* File name */
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+  font-weight: bold;
+  word-break: break-word;
+}
+
+/* Uploaded by text */
+.uploaded-by {
+  margin: 0 0 15px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* ----------------- BUTTONS ----------------- */
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.ask {
+  flex: 1;
+  background: #facc15;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ask:hover {
+  background: #eab308;
+}
+
+.view {
+  flex: 1;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.view:hover {
+  background: #1d4ed8;
+}
+
+/* For future use if you add file icons */
+.file-icon {
+  font-size: 40px;
+  color: #2563eb;
+  margin-bottom: 10px;
+}
